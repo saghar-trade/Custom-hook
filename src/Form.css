@@ -1,0 +1,63 @@
+/* استایل کلی فرم */
+form {
+  background-color: #0b82c9; /* آبی مثل تصویر */
+  padding: 40px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  margin: 100px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* هر گروه از لیبل و ورودی */
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* استایل لیبل */
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: white;
+}
+
+/* استایل input */
+.form-control {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+/* استایل دکمه */
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* رنگ دکمه info */
+.btn-info {
+  background-color: #4fd1c5; /* سبزآبی */
+  color: white;
+}
+
+.btn-info:hover {
+  background-color: #38b2ac;
+}
+
+/* مرکز کردن فرم در وسط صفحه */
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
